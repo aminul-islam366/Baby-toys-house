@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/pagination";
+@import "swiper/css/navigation";
+@import "swiper/css/autoplay";
+@plugin "daisyui";
+
+header a.active {
+  @apply underline;
+}
